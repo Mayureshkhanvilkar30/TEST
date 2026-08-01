@@ -7,3 +7,5 @@ pipeline {
                 echo 'Cloning repository'
                 git 'https://github.com/Mayureshkhanvilkar30/TEST'
             }
+        }
+    }}
